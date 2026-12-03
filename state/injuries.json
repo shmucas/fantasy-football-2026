@@ -1,18 +1,60 @@
 {
   "2026": {
+    "12506": {
+      "name": "Harold Fannin Jr.",
+      "nfl_team": "CLE",
+      "position": "TE",
+      "status": "Practice: Did Not Participate In Practice",
+      "week": 13
+    },
+    "5022": {
+      "name": "Dallas Goedert",
+      "nfl_team": "PHI",
+      "position": "TE",
+      "status": "Practice: Did Not Participate In Practice",
+      "week": 13
+    },
     "5850": {
       "name": "Josh Jacobs",
       "nfl_team": "GB",
       "position": "RB",
-      "status": "Questionable",
-      "week": 12
+      "status": "Practice: Limited Participation in Practice",
+      "week": 13
+    },
+    "5872": {
+      "name": "Deebo Samuel Sr.",
+      "nfl_team": "SF",
+      "position": "WR",
+      "status": "Practice: Did Not Participate In Practice",
+      "week": 13
+    },
+    "6770": {
+      "name": "Joe Burrow",
+      "nfl_team": "CIN",
+      "position": "QB",
+      "status": "Practice: Limited Participation in Practice",
+      "week": 13
     },
     "8183": {
       "name": "Brock Purdy",
       "nfl_team": "SF",
       "position": "QB",
-      "status": "Out",
-      "week": 12
+      "status": "Practice: Limited Participation in Practice",
+      "week": 13
+    },
+    "9480": {
+      "name": "Brenton Strange",
+      "nfl_team": "JAX",
+      "position": "TE",
+      "status": "Practice: Did Not Participate In Practice",
+      "week": 13
+    },
+    "9509": {
+      "name": "Bijan Robinson",
+      "nfl_team": "ATL",
+      "position": "RB",
+      "status": "Practice: Limited Participation in Practice",
+      "week": 13
     }
   }
 }
