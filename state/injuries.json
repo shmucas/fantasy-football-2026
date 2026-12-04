@@ -4,7 +4,7 @@
       "name": "Harold Fannin Jr.",
       "nfl_team": "CLE",
       "position": "TE",
-      "status": "Practice: Did Not Participate In Practice",
+      "status": "Practice: Limited Participation in Practice",
       "week": 13
     },
     "5022": {
@@ -28,10 +28,10 @@
       "status": "Practice: Did Not Participate In Practice",
       "week": 13
     },
-    "6770": {
-      "name": "Joe Burrow",
-      "nfl_team": "CIN",
-      "position": "QB",
+    "6819": {
+      "name": "Michael Pittman",
+      "nfl_team": "PIT",
+      "position": "WR",
       "status": "Practice: Limited Participation in Practice",
       "week": 13
     },
@@ -42,18 +42,18 @@
       "status": "Practice: Limited Participation in Practice",
       "week": 13
     },
+    "8228": {
+      "name": "Jaylen Warren",
+      "nfl_team": "PIT",
+      "position": "RB",
+      "status": "Practice: Did Not Participate In Practice",
+      "week": 13
+    },
     "9480": {
       "name": "Brenton Strange",
       "nfl_team": "JAX",
       "position": "TE",
       "status": "Practice: Did Not Participate In Practice",
-      "week": 13
-    },
-    "9509": {
-      "name": "Bijan Robinson",
-      "nfl_team": "ATL",
-      "position": "RB",
-      "status": "Practice: Limited Participation in Practice",
       "week": 13
     }
   }
