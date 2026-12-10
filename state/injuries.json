@@ -4,50 +4,50 @@
       "name": "Harold Fannin Jr.",
       "nfl_team": "CLE",
       "position": "TE",
-      "status": "Practice: Limited Participation in Practice",
-      "week": 13
+      "status": "Practice: Did Not Participate In Practice",
+      "week": 14
+    },
+    "4035": {
+      "name": "Alvin Kamara",
+      "nfl_team": "NO",
+      "position": "RB",
+      "status": "Practice: Did Not Participate In Practice",
+      "week": 14
+    },
+    "4037": {
+      "name": "Chris Godwin Jr.",
+      "nfl_team": "TB",
+      "position": "WR",
+      "status": "Practice: Did Not Participate In Practice",
+      "week": 14
     },
     "5022": {
       "name": "Dallas Goedert",
       "nfl_team": "PHI",
       "position": "TE",
-      "status": "Out",
-      "week": 13
+      "status": "Practice: Did Not Participate In Practice",
+      "week": 14
     },
     "5850": {
       "name": "Josh Jacobs",
       "nfl_team": "GB",
       "position": "RB",
-      "status": "Questionable",
-      "week": 13
+      "status": "Practice: Limited Participation in Practice",
+      "week": 14
     },
     "5872": {
       "name": "Deebo Samuel Sr.",
       "nfl_team": "SF",
       "position": "WR",
-      "status": "Out",
-      "week": 13
+      "status": "Practice: Did Not Participate In Practice",
+      "week": 14
     },
     "6770": {
       "name": "Joe Burrow",
       "nfl_team": "CIN",
       "position": "QB",
-      "status": "Questionable",
-      "week": 13
-    },
-    "6819": {
-      "name": "Michael Pittman",
-      "nfl_team": "PIT",
-      "position": "WR",
-      "status": "Questionable",
-      "week": 13
-    },
-    "9480": {
-      "name": "Brenton Strange",
-      "nfl_team": "JAX",
-      "position": "TE",
-      "status": "Out",
-      "week": 13
+      "status": "Practice: Limited Participation in Practice",
+      "week": 14
     }
   }
 }
