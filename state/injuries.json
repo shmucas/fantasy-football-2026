@@ -1,38 +1,38 @@
 {
   "2026": {
-    "12506": {
-      "name": "Harold Fannin Jr.",
-      "nfl_team": "CLE",
+    "3271": {
+      "name": "Tyler Higbee",
+      "nfl_team": "LA",
       "position": "TE",
-      "status": "Practice: Limited Participation in Practice",
+      "status": "Practice: Did Not Participate In Practice",
       "week": 14
     },
     "4037": {
       "name": "Chris Godwin Jr.",
       "nfl_team": "TB",
       "position": "WR",
-      "status": "Practice: Limited Participation in Practice",
+      "status": "Questionable",
       "week": 14
     },
     "5022": {
       "name": "Dallas Goedert",
       "nfl_team": "PHI",
       "position": "TE",
-      "status": "Practice: Did Not Participate In Practice",
+      "status": "Out",
       "week": 14
     },
     "5850": {
       "name": "Josh Jacobs",
       "nfl_team": "GB",
       "position": "RB",
-      "status": "Practice: Limited Participation in Practice",
+      "status": "Questionable",
       "week": 14
     },
     "5872": {
       "name": "Deebo Samuel Sr.",
       "nfl_team": "SF",
       "position": "WR",
-      "status": "Practice: Limited Participation in Practice",
+      "status": "Questionable",
       "week": 14
     }
   }
