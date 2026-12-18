@@ -1,5 +1,19 @@
 {
   "2026": {
+    "12506": {
+      "name": "Harold Fannin Jr.",
+      "nfl_team": "CLE",
+      "position": "TE",
+      "status": "Practice: Limited Participation in Practice",
+      "week": 15
+    },
+    "4035": {
+      "name": "Alvin Kamara",
+      "nfl_team": "NO",
+      "position": "RB",
+      "status": "Practice: Did Not Participate In Practice",
+      "week": 15
+    },
     "5022": {
       "name": "Dallas Goedert",
       "nfl_team": "PHI",
@@ -7,11 +21,18 @@
       "status": "Practice: Limited Participation in Practice",
       "week": 15
     },
+    "5850": {
+      "name": "Josh Jacobs",
+      "nfl_team": "GB",
+      "position": "RB",
+      "status": "Practice: Limited Participation in Practice",
+      "week": 15
+    },
     "5872": {
       "name": "Deebo Samuel Sr.",
       "nfl_team": "SF",
       "position": "WR",
-      "status": "Practice: Limited Participation in Practice",
+      "status": "Questionable",
       "week": 15
     }
   }
