@@ -7,6 +7,13 @@
       "status": "Practice: Limited Participation in Practice",
       "week": 15
     },
+    "12529": {
+      "name": "TreVeyon Henderson",
+      "nfl_team": "NE",
+      "position": "RB",
+      "status": "Practice: Limited Participation in Practice",
+      "week": 15
+    },
     "4035": {
       "name": "Alvin Kamara",
       "nfl_team": "NO",
@@ -14,18 +21,25 @@
       "status": "Practice: Did Not Participate In Practice",
       "week": 15
     },
+    "4037": {
+      "name": "Chris Godwin Jr.",
+      "nfl_team": "TB",
+      "position": "WR",
+      "status": "Practice: Did Not Participate In Practice",
+      "week": 15
+    },
     "5022": {
       "name": "Dallas Goedert",
       "nfl_team": "PHI",
       "position": "TE",
-      "status": "Practice: Limited Participation in Practice",
+      "status": "Out",
       "week": 15
     },
     "5850": {
       "name": "Josh Jacobs",
       "nfl_team": "GB",
       "position": "RB",
-      "status": "Practice: Limited Participation in Practice",
+      "status": "Practice: Did Not Participate In Practice",
       "week": 15
     },
     "5872": {
@@ -33,6 +47,13 @@
       "nfl_team": "SF",
       "position": "WR",
       "status": "Questionable",
+      "week": 15
+    },
+    "6770": {
+      "name": "Joe Burrow",
+      "nfl_team": "CIN",
+      "position": "QB",
+      "status": "Practice: Limited Participation in Practice",
       "week": 15
     }
   }
