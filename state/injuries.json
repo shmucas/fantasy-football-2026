@@ -4,7 +4,7 @@
       "name": "TreVeyon Henderson",
       "nfl_team": "NE",
       "position": "RB",
-      "status": "Practice: Did Not Participate In Practice",
+      "status": "Out",
       "week": 16
     },
     "2133": {
@@ -25,7 +25,7 @@
       "name": "Deebo Samuel Sr.",
       "nfl_team": "SF",
       "position": "WR",
-      "status": "Practice: Did Not Participate In Practice",
+      "status": "Out",
       "week": 16
     },
     "6770": {
@@ -39,7 +39,7 @@
       "name": "Bijan Robinson",
       "nfl_team": "ATL",
       "position": "RB",
-      "status": "Practice: Did Not Participate In Practice",
+      "status": "Out",
       "week": 16
     }
   }
