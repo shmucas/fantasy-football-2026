@@ -1,46 +1,18 @@
 {
   "2026": {
-    "12529": {
-      "name": "TreVeyon Henderson",
-      "nfl_team": "NE",
-      "position": "RB",
-      "status": "Out",
-      "week": 16
-    },
-    "2133": {
-      "name": "Davante Adams",
-      "nfl_team": "LA",
+    "11624": {
+      "name": "Xavier Worthy",
+      "nfl_team": "KC",
       "position": "WR",
-      "status": "Out",
-      "week": 16
+      "status": "Practice: Did Not Participate In Practice",
+      "week": 17
     },
-    "5850": {
-      "name": "Josh Jacobs",
-      "nfl_team": "GB",
-      "position": "RB",
-      "status": "Practice: Limited Participation in Practice",
-      "week": 16
-    },
-    "5872": {
-      "name": "Deebo Samuel Sr.",
-      "nfl_team": "SF",
+    "11631": {
+      "name": "Brian Thomas Jr.",
+      "nfl_team": "JAX",
       "position": "WR",
-      "status": "Out",
-      "week": 16
-    },
-    "6770": {
-      "name": "Joe Burrow",
-      "nfl_team": "CIN",
-      "position": "QB",
-      "status": "Practice: Limited Participation in Practice",
-      "week": 16
-    },
-    "9509": {
-      "name": "Bijan Robinson",
-      "nfl_team": "ATL",
-      "position": "RB",
-      "status": "Out",
-      "week": 16
+      "status": "Practice: Did Not Participate In Practice",
+      "week": 17
     }
   }
 }
