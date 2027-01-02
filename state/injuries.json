@@ -4,14 +4,14 @@
       "name": "Xavier Worthy",
       "nfl_team": "KC",
       "position": "WR",
-      "status": "Practice: Did Not Participate In Practice",
+      "status": "Out",
       "week": 17
     },
     "11631": {
       "name": "Brian Thomas Jr.",
       "nfl_team": "JAX",
       "position": "WR",
-      "status": "Practice: Did Not Participate In Practice",
+      "status": "Out",
       "week": 17
     },
     "12529": {
@@ -28,9 +28,9 @@
       "status": "Practice: Did Not Participate In Practice",
       "week": 17
     },
-    "4035": {
-      "name": "Alvin Kamara",
-      "nfl_team": "NO",
+    "5850": {
+      "name": "Josh Jacobs",
+      "nfl_team": "GB",
       "position": "RB",
       "status": "Practice: Did Not Participate In Practice",
       "week": 17
